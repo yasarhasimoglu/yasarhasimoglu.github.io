@@ -26,22 +26,66 @@
   "@type": "Service",
   "name": "Akvaryum Tasarımı",
   "serviceType": "Akvaryum mimarisi ve mühendisliği",
-  "provider": { "@type": "Organization", "name": "Haşimoğlu Mimarlık İnşaat Ltd. Şti.", "url": "https://hmimar.com/", "logo": "https://hmimar.com/logo.png"  },
+  "provider": {
+    "@id": "https://hmimar.com/#organization",
+    "@type": "Organization",
+    "name": "Haşimoğlu Mimarlık İnşaat Ltd. Şti.",
+    "url": "https://hmimar.com/",
+    "logo": "https://hmimar.com/logo.png"
+  },
   "areaServed": [
-    { "@type": "Country", "name": "Türkiye" },
-    { "@type": "City", "name": "İstanbul" },
-    { "@type": "City", "name": "Ankara" },
-    { "@type": "City", "name": "İzmir" },
-    { "@type": "City", "name": "Bursa" },
-    { "@type": "City", "name": "Antalya" },
-    { "@type": "City", "name": "Eskişehir" },
-    { "@type": "City", "name": "Trabzon" },
-    { "@type": "City", "name": "Adana" },
-    { "@type": "City", "name": "Gaziantep" },
-    { "@type": "City", "name": "Konya" },
-    { "@type": "City", "name": "Kayseri" }
+    {
+      "@type": "Country",
+      "name": "Türkiye"
+    },
+    {
+      "@type": "City",
+      "name": "İstanbul"
+    },
+    {
+      "@type": "City",
+      "name": "Ankara"
+    },
+    {
+      "@type": "City",
+      "name": "İzmir"
+    },
+    {
+      "@type": "City",
+      "name": "Bursa"
+    },
+    {
+      "@type": "City",
+      "name": "Antalya"
+    },
+    {
+      "@type": "City",
+      "name": "Eskişehir"
+    },
+    {
+      "@type": "City",
+      "name": "Trabzon"
+    },
+    {
+      "@type": "City",
+      "name": "Adana"
+    },
+    {
+      "@type": "City",
+      "name": "Gaziantep"
+    },
+    {
+      "@type": "City",
+      "name": "Konya"
+    },
+    {
+      "@type": "City",
+      "name": "Kayseri"
+    }
   ],
-  "description": "Tünel akvaryum, dev tonajlı akvaryum, doğal yaşam parkı ve su altı dekorasyon projelerinde uçtan uca tasarım, mühendislik ve danışmanlık."
+  "description": "Büyük ölçekli akvaryumlar ve tematik yapılar için konsept ve fizibilite, ziyaretçi dolaşımı, tank ve akrilik panel detayları ile yaşam destek sistemi (LSS) koordinasyonu.",
+  "@id": "https://hmimar.com/hizmetler/akvaryum-tasarimi.html#service",
+  "url": "https://hmimar.com/hizmetler/akvaryum-tasarimi.html"
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -114,6 +158,18 @@
       <div class="step"><div class="n">02</div><h4 data-i18n="st.2.h">Mühendislik & Hesap</h4><p data-i18n="st.2.p">Tank statiği, akrilik kalınlığı, yük ve su yönetimi hesapları; uygulama projeleri.</p></div>
       <div class="step"><div class="n">03</div><h4 data-i18n="st.3.h">Üretim & Uygulama</h4><p data-i18n="st.3.p">Tank imalatı, dekor üretimi ve saha montajının koordineli yürütülmesi.</p></div>
       <div class="step"><div class="n">04</div><h4 data-i18n="st.4.h">Devreye Alma & Bakım</h4><p data-i18n="st.4.p">Su döngüsü, sistem testleri, canlı yerleşimi ve sürdürülebilir bakım planı.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="overview" aria-labelledby="aquarium-guide">
+  <div class="wrap">
+    <h2 class="title" id="aquarium-guide" data-i18n="guide.title">Yatırımcılar için akvaryum proje rehberi</h2>
+    <div class="lead">
+      <h3 data-i18n="guide.brief.q">Bir akvaryum projesinde ilk olarak neler belirlenir?</h3>
+      <p data-i18n="guide.brief.a">Proje konumu, hedef ziyaretçi kapasitesi, tank türleri, yaklaşık bütçe ve açılış takvimi ilk görüşmede ele alınır. Mevcut yapılarda ana tankın ve teknik hacimlerin yerleşimi, ziyaretçi akışı ve bakım erişimi konsept aşamasında birlikte değerlendirilir.</p>
+      <h3 data-i18n="guide.lss.q">Yaşam destek sistemi (LSS) mimari projeyi nasıl etkiler?</h3>
+      <p data-i18n="guide.lss.a">Filtrasyon, su dolaşımı ve izleme ekipmanları teknik alan, servis güzergâhı ve bakım erişimi gerektirir. Bu ihtiyaçları tank ve akrilik panel detaylarıyla birlikte ele alarak mimari ve mühendislik ekipleri arasındaki koordinasyonu yürütüyoruz.</p>
     </div>
   </div>
 </section>
@@ -205,6 +261,11 @@
 <script>
 window.HMI_I18N = {
   en: {
+    'guide.title': "Aquarium project guide for investors",
+    'guide.brief.q': "What do you establish first in an aquarium project?",
+    'guide.brief.a': "The initial discussion covers the site, target visitor capacity, tank types, indicative budget and opening schedule. For existing buildings, the concept stage considers the main tank and technical spaces alongside visitor flow and maintenance access.",
+    'guide.lss.q': "How does a life support system (LSS) affect the architectural design?",
+    'guide.lss.a': "Filtration, water circulation and monitoring equipment require plant space, service routes and maintenance access. We coordinate these requirements with tank and acrylic panel details across the architectural and engineering teams.",
     'meta.title': "Aquarium Design | HMİ Haşimoğlu Mimarlık",
     'dhero.crumb': "Aquarium Design",
     'dhero.h1': "Aquarium <em>Design</em>",
@@ -248,6 +309,11 @@ window.HMI_I18N = {
     'btn.wa': "Message on WhatsApp"
   },
   ar: {
+    'guide.title': "دليل مشاريع الأحواض المائية للمستثمرين",
+    'guide.brief.q': "ما الذي يُحدَّد في بداية مشروع الحوض المائي؟",
+    'guide.brief.a': "تناقش الجلسة الأولى الموقع والطاقة الاستيعابية المستهدفة وأنواع الأحواض والميزانية التقريبية وموعد الافتتاح. وفي المباني القائمة، تدرس مرحلة التصميم الأولي موقع الحوض الرئيسي والمساحات الفنية ومسارات الزوار وإمكانية الوصول للصيانة.",
+    'guide.lss.q': "كيف يؤثر نظام دعم الحياة (LSS) في التصميم المعماري؟",
+    'guide.lss.a': "تحتاج معدات الترشيح وتدوير المياه والمراقبة إلى مساحات فنية ومسارات للخدمات وإمكانية الوصول للصيانة. ننسّق هذه المتطلبات وتفاصيل الخزانات والألواح الأكريليكية بين الفرق المعمارية والهندسية.",
     'meta.title': "تصميم الأحواض المائية | HMİ Haşimoğlu Mimarlık",
     'dhero.crumb': "تصميم الأحواض المائية",
     'dhero.h1': "تصميم <em>الأحواض المائية</em>",
